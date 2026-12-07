@@ -1,0 +1,57 @@
+# Only these players can use the pouch (case-insensitive).
+# Leave the list empty to allow everyone.
+allowed-players:
+  - xnervuv
+
+pouch:
+  material: BLACK_BUNDLE
+  name: "&6Thief's Pouch"
+  lore:
+    - "&7Right-click to pick a target nearby."
+    - "&7Right-click a player to target them directly."
+
+# Max distance (blocks) to a target, to pick them and to keep the menu open
+range: 30.0
+
+# Seconds you must wait after a session ends before using the pouch again
+cooldown-seconds: 10
+
+# Seconds the victim's inventory menu stays open
+session-seconds: 30
+
+# Max items taken per steal click (0 = whole stack)
+max-steal-amount: 8
+
+actions:
+  scramble:
+    enabled: true
+  force-drop:
+    enabled: true
+    stacks: 3
+
+# Items that can never be stolen or dropped
+blacklist:
+  - NETHERITE_INGOT
+  - ELYTRA
+  - TOTEM_OF_UNDYING
+
+gui:
+  selector-title: "&8Choose a target"
+  victim-title: "&8Pickpocketing {victim}"
+
+messages:
+  prefix: "&8[&6Pouch&8] "
+  no-permission: "&cYou don't have permission."
+  not-allowed: "&cThis pouch isn't for you."
+  cooldown: "&cWait {seconds}s before using the pouch again."
+  no-targets: "&7Nobody is close enough to pickpocket."
+  invalid-target: "&cYou can't pickpocket that player."
+  cannot-steal: "&cYou can't take that item."
+  stole: "&aYou stole &e{amount}x {item}&a!"
+  scrambled: "&aYou shuffled &e{victim}&a's pockets."
+  dropped: "&aYou made &e{victim}&a drop their stuff!"
+  victim-scrambled: "&cYour inventory feels all mixed up!"
+  victim-dropped: "&cSomething made your items fall out of your pockets!"
+  too-far: "&7The target moved too far away."
+  victim-left: "&7The target left."
+  time-up: "&7You ran out of time."

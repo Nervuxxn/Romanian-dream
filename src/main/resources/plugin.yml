@@ -1,0 +1,25 @@
+name: PickpocketPouch
+version: 4.0.0
+main: dev.pickpocket.PickpocketPlugin
+api-version: "26.3"
+description: Pickpocket players through a GUI - steal, scramble or force-drop items.
+commands:
+  pouch:
+    description: Give or reload the pickpocket pouch.
+    usage: /pouch <give [player]|reload>
+permissions:
+  pickpocket.use:
+    description: Use the pouch and steal items.
+    default: true
+  pickpocket.scramble:
+    description: Use the scramble inventory button.
+    default: true
+  pickpocket.forcedrop:
+    description: Use the force drop button.
+    default: true
+  pickpocket.give:
+    description: /pouch give and /pouch reload.
+    default: op
+  pickpocket.immune:
+    description: Cannot be targeted by pickpockets.
+    default: false
